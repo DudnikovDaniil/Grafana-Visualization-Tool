@@ -10,8 +10,7 @@
 
 В Grafana подключил Prometheus как источник данных:
 
-![Datasource](01-datasource.png)
-
+![Datasource](screenshots/01-datasource.png)
 ---
 
 ## Задание 2. Dashboard с метриками
@@ -44,7 +43,7 @@ node_memory_MemFree_bytes / 1024 / 1024
 node_filesystem_avail_bytes{mountpoint="/"} / 1024 / 1024 / 1024
 ```
 
-![Dashboard](02-dashboard.png)
+![Dashboard](screenshots/02-dashboard.png)
 
 ---
 
@@ -56,7 +55,7 @@ node_filesystem_avail_bytes{mountpoint="/"} / 1024 / 1024 / 1024
 - **Условие:** `WHEN avg() OF query(A) IS ABOVE 80`
 - **Статус:** Normal (при CPU < 80%) / Firing (при CPU > 80%)
 
-![Alert](03-alert-rule.png)
+![Alert](screenshots/03-alert-rule.png)
 
 ---
 
